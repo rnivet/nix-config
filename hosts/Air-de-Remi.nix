@@ -15,6 +15,7 @@
     ];
     casks = [
       "readdle-spark"
+      "hermes-desktop"
       "signal"
       "whatsapp"
       "roon"

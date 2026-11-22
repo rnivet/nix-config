@@ -19,7 +19,14 @@ in {
       vi = "nvim";
       vim = "nvim";
     };
+    # ~/.local/bin on PATH. Kept as a literal line in .zprofile and .zshrc so
+    # installers (e.g. Hermes) that grep for it don't try to edit these files.
+    profileExtra = ''
+      case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+    '';
     initContent = ''
+      case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+
       # Auto-start herdr only in Ghostty, skip if already inside a herdr session
       # or in a Herdr.app pane (it embeds libghostty, so TERM_PROGRAM is ghostty too)
       if [[ "$TERM_PROGRAM" == "ghostty" && -z "$HERDR_PANE_ID" \

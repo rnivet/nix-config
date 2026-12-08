@@ -66,9 +66,7 @@
         deny = [
           "Read(./.env)"
         ];
-        ask = [
-          "Bash(git push *)"
-        ];
+        ask = [];
         allow = [
           "Bash(ls *)"
           "Bash(find *)"

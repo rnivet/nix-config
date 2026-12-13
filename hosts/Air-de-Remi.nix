@@ -26,9 +26,10 @@
       "protonvpn"
       "telegram"
       "cyberduck"
-      "balenaetcher"
+      "etcher"
       "herdr-app"
       "bitwarden"
+      "element"
     ];
   };
   age_secrets = {

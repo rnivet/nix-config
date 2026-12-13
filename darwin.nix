@@ -59,7 +59,11 @@
     # Necessary for using flakes on this system.
     settings.experimental-features = "nix-command flakes";
     settings.trusted-users = ["root" "remi"];
-    gc.automatic = true;
+    gc = {
+      automatic = true;
+      options = "--delete-older-than 14d";
+    };
+    optimise.automatic = true;
   };
 
   # Create /etc/zshrc that loads the nix-darwin environment.

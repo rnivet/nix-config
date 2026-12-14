@@ -1,11 +1,11 @@
 {
-  pkgs,
   hostConf,
   ...
 }: {
   programs.ghostty = {
     enable = true;
-    package = pkgs.ghostty-bin;
+    # Installed as a Homebrew cask (darwin.nix); Home Manager only writes the config
+    package = null;
     enableZshIntegration = true;
     settings = {
       term = "xterm-256color";

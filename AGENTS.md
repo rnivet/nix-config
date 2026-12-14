@@ -22,7 +22,8 @@ This configuration uses **ragenix** (not agenix) for managing secrets with age e
 
 ## Package Sources
 
-- Prefer nixpkgs for all packages (`home.packages` via a `programs/*.nix` module, or `environment.systemPackages`)
+- macOS GUI apps (`.app` bundles) go in Homebrew casks (`homebrew.casks` in `darwin.nix` for all hosts, `homebrew_extras.casks` in `hosts/*.nix` for one host); Home Manager modules may still manage their config with `package = null`
+- Prefer nixpkgs for all other packages (`home.packages` via a `programs/*.nix` module, or `environment.systemPackages`)
 - Use Homebrew (`homebrew_extras` in `hosts/*.nix`) only as a fallback when a package is not available in nixpkgs or doesn't build on darwin
 
 ## Code Style Guidelines

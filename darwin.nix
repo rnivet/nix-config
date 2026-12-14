@@ -1,6 +1,5 @@
 {
   pkgs,
-  pkgs-unstable,
   agenix,
   hostConf,
   ...
@@ -24,7 +23,6 @@
   environment.systemPackages =
     [
       agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
-      pkgs-unstable.slack
     ]
     ++ (hostConf.systemPackages_extras or []);
 
@@ -121,12 +119,15 @@
     casks =
       [
         "claude"
+        "dbeaver-community"
         "firefox"
+        "ghostty"
         "google-chrome"
         "obsidian"
         "onlyoffice"
         "qlmarkdown"
         "qobuz"
+        "slack"
         "zen"
       ]
       ++ (hostConf.homebrew_extras.casks or []);

@@ -35,6 +35,7 @@
       # the env var takes precedence.
       env = {
         CLAUDE_CODE_EFFORT_LEVEL = "high";
+        CLAUDE_CODE_DISABLE_SHIP = "1";
       };
       outputStyle = "Concise";
       hooks = {
